@@ -7,7 +7,8 @@
 ![size](https://img.shields.io/badge/bundle-~14%20KB-brightgreen)
 ![platform](https://img.shields.io/badge/platform-DSH%20Desktop%20%2F%20Web-black)
 
-[中文](README.md) · [Install](#install) · [Why not make the model think in Chinese](#why-not-make-the-model-think-in-chinese)
+[中文](README.md)
+> [How to install](#install) · [Why not make the model think in Chinese](#why-not-make-the-model-think-in-chinese)
 
 ## What it is
 
