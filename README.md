@@ -9,7 +9,8 @@
 ![api](https://img.shields.io/badge/API%20key-not%20required-success)
 
 [English](README.en.md)
-[安装](#安装) · [为什么不让模型直接用中文思考](#为什么不让模型直接用中文思考)
+
+> [<如何安装？>](#安装) · [<为什么不让模型直接用中文思考？>](#为什么不让模型直接用中文思考)
 
 ---
 
