@@ -1,0 +1,4 @@
+# dsh-cot-zh bundle patch: host translate route + client reasoning-body slot.
+- insert:
+    - id: dsh-cot-zh
+      name: dsh-cot-zh

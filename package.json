@@ -1,0 +1,28 @@
+{
+  "name": "dsh-cot-zh",
+  "version": "0.1.0",
+  "description": "Real-time English-to-Simplified-Chinese translation of the model's reasoning, powered by a free anonymous Bing endpoint and served from the local Host.",
+  "type": "module",
+  "main": "index.js",
+  "icon": "icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": { "platform": "web" }
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "license": "MIT",
+  "engines": { "node": ">=22" }
+}

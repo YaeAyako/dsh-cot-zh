@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Reasoning translator",
+    "description": "Translate the model's English reasoning into Simplified Chinese in real time. Translation uses a free anonymous Bing endpoint, stays on the local Host, and never calls DeepSeek API."
+  }
+}

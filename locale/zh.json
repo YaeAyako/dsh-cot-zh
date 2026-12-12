@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "思考过程翻译",
+    "description": "把模型的英文思考过程实时翻译成简体中文。走免费的匿名 Bing 端点，只在本地 Host 内转发，不调用 DeepSeek API、不花 token。"
+  }
+}
